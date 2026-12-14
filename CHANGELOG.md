@@ -6,6 +6,7 @@ All notable user-facing changes to this project are documented here. This projec
 
 ### Added
 
+- A plate: an exploded view of the controller in the style of an antique patent drawing, with a numbered key (`docs/drawings/`), and the "keep the drawings current" rule in the agent instruction files (Engineering Constitution 1.57.0, ADR-0008).
 - Case v3 (`hardware/case/uno_case_v3.py`): no heat-set inserts. Press-fit lid with crush ribs instead of corner bosses and screws; the Uno screws straight into pilot holes (M2x6 socket heads, M3 self-tappers); matrix posts use M2 pilot holes. Full set (base, lid with estimated matrix posts, plunger, plugs) sliced in `print_v3/` for gray PETG; plugs get 0.5 mm top clearance for bridge sag. Geometry tests in `tests/test_case_v3_geometry.py`.
 - Case v2 lid: sliced once the matrix module is measured (see `docs/case.md`).
 - `docs/CONSTITUTION_ADOPTION.md`: before and after metrics for the constitution adoption.
