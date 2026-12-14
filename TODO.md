@@ -10,6 +10,7 @@ Living roadmap. Open items are `[ ]`, in progress `[~]`, done `[x]`.
 - [ ] Set `CYCLE_ON_POWERUP = false` once IR works, so power-up resumes the last state (ADR 0004).
 - [ ] Home Assistant control: serial bridge on a nearby host, or move to an ESP32 + ESPHome.
 - [ ] Optional second button on D5 (brightness/speed); firmware already supports it.
+- [ ] Generate a dimensioned drawing set for the case from the CAD in `hardware/case/` and link it from `docs/drawings/README.md` (constitution `DOCUMENTATION.md`, "The Drawing Set"). Until then `check_drawings.sh` reports one `physical` finding.
 
 ## Technical Debt
 

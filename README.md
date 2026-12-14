@@ -8,6 +8,8 @@ A West & Arrow battery string light (originally 3xAA, single slide switch) conve
 
 ![Finished electronics: twinkle effect with the icon on the matrix](docs/images/26-twinkle-verified.jpg)
 
+The parts on one page: the [plate](docs/drawings/plate.svg), an exploded view with a numbered key in [docs/drawings/](docs/drawings/README.md).
+
 ## What it does
 
 - Runs from USB or a 9 V barrel adapter. No more batteries.
