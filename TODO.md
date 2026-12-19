@@ -23,6 +23,7 @@ Living roadmap. Open items are `[ ]`, in progress `[~]`, done `[x]`.
 
 ## Testing
 
+- [ ] Run the next hands-on device test as a guided manual trial (`constitution/TESTING.md`, "Guided Manual Trials", new in constitution 1.58.0): simulated device first where there is one, one step at a time, with a saved record the agent checks against each Pass. Start from `constitution/templates/docs/MANUAL_TRIAL.md`, and keep the raw record in a git-ignored folder.
 - [ ] GAP-001: add a real Arduino compile in CI (`arduino/compile-sketches` action with IRremote and LedControl).
 - [ ] GAP-002: unit-test effect timing (`effectLevel`) on the host with a fake `millis()`.
 - [ ] GAP-004: record verified IR codes once the receiver is replaced.
